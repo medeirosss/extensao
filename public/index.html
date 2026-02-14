@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MedControl ILPI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>MedControl ILPI</h1>
+    <p class="subtitle">MVP Social — Controle de Medicação (ADS)</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Login (demo)</h2>
+      <div class="row">
+        <input id="user" placeholder="usuário" value="admin" />
+        <input id="pass" placeholder="senha" type="password" value="admin123" />
+        <button id="btnLogin">Entrar</button>
+      </div>
+      <p id="loginStatus" class="muted"></p>
+    </section>
+
+    <section class="card">
+      <h2>Dashboard do dia</h2>
+      <div class="row">
+        <input id="date" type="date" />
+        <button id="btnLoad">Carregar</button>
+      </div>
+      <div id="dashboard"></div>
+    </section>
+
+    <section class="card">
+      <h2>Relatório semanal (CSV)</h2>
+      <div class="row">
+        <input id="from" type="date" />
+        <input id="to" type="date" />
+        <button id="btnCsv">Baixar CSV</button>
+      </div>
+      <p class="muted">Dica: use um intervalo de 7 dias.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
